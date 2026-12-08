@@ -1,0 +1,15 @@
+{
+  "id": "example-001",
+  "title": "Synthetic example",
+  "domain": "research",
+  "kind": "hypothesis",
+  "source_urls": [],
+  "observed_at": null,
+  "verified_at": null,
+  "confidence": "unverified",
+  "classification": "private",
+  "related_ids": [],
+  "status": "proposed",
+  "version": 1,
+  "limitations": []
+}

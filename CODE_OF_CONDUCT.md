@@ -1,0 +1,2 @@
+# Community code of conduct
+Welcome contributors of all backgrounds, experience levels and cognitive styles. Critique ideas and evidence, not people. Harassment, discrimination, threats, disclosure of private information and abusive behaviour are unacceptable. Report concerns privately to the repository maintainer. Maintainers may moderate or restrict participation to protect the community. Do not include sensitive information in public reports.
